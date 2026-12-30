@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:03.810
+Hi, my name is Uzair, and this is TaxThread.
+
+2
+00:00:04.300 --> 00:00:06.540
+It helps tax teams find risky prices
+
+3
+00:00:06.540 --> 00:00:09.469
+inside a company, before the IRS does.
+
+4
+00:00:10.536 --> 00:00:15.116
+When a US company deals with its own branches abroad, it pays them.
+
+5
+00:00:15.116 --> 00:00:18.606
+Interest on loans, royalties, management fees.
+
+6
+00:00:19.439 --> 00:00:23.109
+If those prices don't match what independent companies would agree,
+
+7
+00:00:23.439 --> 00:00:26.629
+the IRS can adjust them, and add tax and penalties.
+
+8
+00:00:27.593 --> 00:00:30.233
+Checking that by hand means spreadsheets on one
+
+9
+00:00:30.233 --> 00:00:32.463
+side, and long regulations on the other.
+
+10
+00:00:33.190 --> 00:00:36.290
+It's for in-house tax teams at companies with foreign branches,
+
+11
+00:00:36.290 --> 00:00:40.300
+and for the advisers and accountants who review them.
+
+12
+00:00:40.630 --> 00:00:43.740
+It does the first pass, so they can spend their time on judgement.
+
+13
+00:00:44.573 --> 00:00:46.263
+Here's a sample team's dashboard.
+
+14
+00:00:46.553 --> 00:00:50.303
+Eight companies and nineteen transactions, all with made-up figures.
+
+15
+00:00:51.029 --> 00:00:54.089
+At the top is the possible extra tax and penalties, about
+
+16
+00:00:54.089 --> 00:00:59.039
+sixteen point seven million dollars, and which companies it comes from.
+
+17
+00:00:59.617 --> 00:01:02.867
+Findings lists every problem, worst first.
+
+18
+00:01:03.483 --> 00:01:06.453
+Transactions shows each price against its range.
+
+19
+00:01:06.903 --> 00:01:09.893
+The shaded bar is what independent companies agree.
+
+20
+00:01:10.363 --> 00:01:11.913
+The dot is this company.
+
+21
+00:01:12.598 --> 00:01:14.248
+Let's open the riskiest one.
+
+22
+00:01:14.618 --> 00:01:17.328
+Meridian Logistics scores ninety-two out of a hundred.
+
+23
+00:01:17.963 --> 00:01:20.983
+Its US company borrowed three hundred million dollars from a
+
+24
+00:01:20.983 --> 00:01:24.423
+group company in Luxembourg, at nine point three percent.
+
+25
+00:01:24.423 --> 00:01:27.953
+The range here is five and a half to seven point one.
+
+26
+00:01:28.405 --> 00:01:32.305
+That could mean a nine point three million dollar adjustment, about two
+
+27
+00:01:32.305 --> 00:01:34.045
+million in extra tax, and a possible penalty
+
+28
+00:01:34.045 --> 00:01:36.675
+of around three hundred and ninety thousand.
+
+29
+00:01:37.657 --> 00:01:38.558
+What if the rate were different?
+
+30
+00:01:38.558 --> 00:01:41.827
+I'll move it to the median, six point two percent.
+
+31
+00:01:42.459 --> 00:01:46.149
+The adjustment, the extra tax and the penalty all drop to zero.
+
+32
+00:01:46.579 --> 00:01:49.499
+The score only falls to eighty-seven, because the
+
+33
+00:01:49.499 --> 00:01:51.569
+company still carries a lot of debt.
+
+34
+00:01:52.096 --> 00:01:56.686
+So you see what a price change fixes, and what it doesn't.
+
+35
+00:01:57.175 --> 00:01:59.535
+For any transaction, it can draft a review
+
+36
+00:01:59.535 --> 00:02:01.625
+memo that cites the rules it used.
+
+37
+00:02:02.115 --> 00:02:04.925
+It's a draft, and a professional still has to review it.
+
+38
+00:02:06.314 --> 00:02:07.924
+You can also ask a question.
+
+39
+00:02:08.414 --> 00:02:13.504
+Answers come from the tax code, Treasury regulations and IRS guidance.
+
+40
+00:02:15.657 --> 00:02:17.837
+Each statement is checked against its source,
+
+41
+00:02:17.837 --> 00:02:19.967
+and marked if it can't be matched.
+
+42
+00:02:21.491 --> 00:02:23.481
+Benchmark tests a single price.
+
+43
+00:02:24.849 --> 00:02:28.819
+Documents tracks the ten records that help protect a company from penalties.
+
+44
+00:02:29.682 --> 00:02:32.112
+And Rules holds the source text.
+
+45
+00:02:33.667 --> 00:02:35.807
+To add your own company, fill in a form,
+
+46
+00:02:35.807 --> 00:02:38.337
+or upload a document and check what it read.
+
+47
+00:02:38.995 --> 00:02:42.395
+When it's ready to share, download it as a PDF or Word
+
+48
+00:02:42.395 --> 00:02:46.005
+report, with the findings, the estimates and the rules behind them.
+
+49
+00:02:47.019 --> 00:02:48.019
+This is TaxThread.
+
+50
+00:02:48.019 --> 00:02:50.829
+It covers US federal rules.
+
+51
+00:02:51.379 --> 00:02:53.589
+It's a first review, not tax advice.
+
+52
+00:02:54.184 --> 00:02:56.344
+I designed and built it end to end,
+
+53
+00:02:56.344 --> 00:02:58.314
+and I'd love to show you more.
+
+54
+00:02:58.664 --> 00:02:59.654
+Thank you for watching.
