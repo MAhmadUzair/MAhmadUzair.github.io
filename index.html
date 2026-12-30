@@ -4,12 +4,14 @@
 <button class="skip" data-plain>Skip the office and read it as a page</button>
 <canvas aria-hidden="true"></canvas>
 <header><h1>Uzair<span>Forward Deployed AI Engineer</span><span>Lahore, PK</span></h1></header>
-<nav id="tools" aria-label="Help"><button id="tour">Show me around</button><button data-plain>Read as a page</button></nav>
+<nav id="tools" aria-label="Help"><button id="ask" data-slip>Give us a job</button><button id="tour">Show me around</button><button data-plain>Read as a page</button></nav>
 <main><nav id="labs" aria-label="Rooms"></nav><div id="tags" aria-hidden="true"></div>
 <div id="bubble" hidden><b></b><p></p><div></div></div></main>
-<aside id="sheet" hidden aria-labelledby="st"><div class="band"><div class="top"><p class="from"></p><button class="x">Close</button></div><h2 id="st" tabindex="-1"></h2></div><div class="in"></div></aside>
+<aside id="sheet" hidden aria-labelledby="st"><div class="band"><div class="top"><p class="from"></p><span class="ends"><button class="ans" hidden>Back to the answer</button><button class="x">Close</button></span></div><h2 id="st" tabindex="-1"></h2></div><div class="in"></div></aside>
 <div id="paint" role="group" aria-label="Paint the office"><span>Paint</span><button data-paint="night" style="--p:#151b31">Night</button><button data-paint="day" style="--p:#24424b">Petrol</button><button data-paint="concrete" style="--p:#b5b3aa">Concrete</button><button data-paint="khaki" style="--p:#bda568">Khaki</button></div>
+<div id="time" role="group" aria-label="My career, 2019 to now"><p hidden></p><div><button id="play">Play my career</button><span class="track"><span class="ticks" aria-hidden="true"></span><input id="when" type="range" min="0" max="95" value="95" aria-label="Date"></span><output>Now</output></div></div>
 <div id="tip" hidden></div><p id="live" aria-live="polite"></p>
 <dialog id="plain" aria-label="Everything as a page"><button class="x">Back to the office</button><div class="in"></div></dialog>
+<dialog id="slip" aria-labelledby="slt"><form method="dialog"><h2 id="slt">What’s the job?</h2><label for="want">Paste a job description, or say what you need in a few words. The agents will look for proof that Uzair can do it, and tell you what’s missing.</label><textarea id="want" rows="7" maxlength="12000" spellcheck="false"></textarea><p class="err" role="alert" hidden></p><p class="egs"><span>Or try</span><button type="button">Fraud detection for a bank</button><button type="button">A private chatbot over our own documents</button><button type="button">Python and COBOL developer</button></p><p class="go"><button type="submit" class="big">Send the agents</button><button type="button" class="no">Never mind</button></p><p class="fine">This matches words in your browser. It isn’t an AI model, and nothing you type is sent anywhere.</p></form></dialog>
 <script src="office.js"></script>
 </body></html>
